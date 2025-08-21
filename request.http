@@ -1,0 +1,19 @@
+GET http://localhost:8080/ping
+
+###
+
+POST http://localhost:8080/customers
+
+{
+    "id": 2,
+    "name":"Nico Ames",
+    "email": "asdsad@gmail.com"
+}
+
+###
+
+GET http://localhost:8080/customers/23
+
+###
+
+GET http://localhost:8080/customers
